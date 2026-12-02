@@ -1,4 +1,3 @@
-
 import "./ProductCategories.css";
 
 const categories = [
