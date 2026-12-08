@@ -44,6 +44,12 @@
 
 /* LOGO */
 
+.navbar-logo {
+  width: 150px;
+  height: 65px;
+  object-fit: contain;
+  display: block;
+}
 .gajrika-logo {
   font-family: Georgia, "Times New Roman", serif;
   font-size: 32px;

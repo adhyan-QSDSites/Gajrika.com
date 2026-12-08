@@ -22,7 +22,12 @@ function Navbar() {
           className="gajrika-logo"
           onClick={closeMenu}
         >
-          GAJRIKA<span>.</span>
+          {/* GAJRIKA<span>.</span> */}
+          <img
+          src="public\images\Logo.png"
+          alt="Gajrika Cosmetic & Beauty Company"
+          className="navbar-logo"
+          />
         </a>
 
         {/* NAVIGATION LINKS */}
