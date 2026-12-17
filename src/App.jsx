@@ -18,7 +18,7 @@ function App() {
     <>
       <SmoothScroll />
 
-      <Navbar />
+      {/* <Navbar /> */}
 
       <main>
         <Hero />
